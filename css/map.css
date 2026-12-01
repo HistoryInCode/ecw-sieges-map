@@ -8,8 +8,8 @@
   --rule: #b9a47c;
   --sea: #cdd0bd;
   --sea-line: #aeb39c;
-  --parl: #24508f;   /* Parliament: blue */
-  --roy: #b0202e;    /* Royalists: red */
+  --parl: #24508f;   /* Royalists: blue */
+  --roy: #b0202e;    /* Parliament: red */
   --scot: #e0ad1f;   /* Scots: yellow */
   --focus: #1f4e79;
   --card: var(--paper);        /* pop-ups and hover labels: same parchment as the map */
