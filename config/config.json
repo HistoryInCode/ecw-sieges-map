@@ -66,14 +66,14 @@
   },
 
   "sides": [
-    { "value": "Parliamentarians", "label": "Parliament", "plural": "Parliamentarians", "colour": "#24508f" },
-    { "value": "Royalists", "label": "Royalists", "plural": "Royalists", "colour": "#b0202e" },
+    { "value": "Parliamentarians", "label": "Parliament", "plural": "Parliamentarians", "colour": "#b0202e" },
+    { "value": "Royalists", "label": "Royalists", "plural": "Royalists", "colour":  "#24508f" },
     { "value": "Scots", "label": "Scots", "plural": "the Scots", "colour": "#e0ad1f" }
   ],
 
   "help_help": "The 'How to use this map' guide: one step per part of the page. 'target' is the part to point at (#map, #storiesBox, #hist, #sides, #sizeToggle, #search, #resetAll); add, remove, reorder or reword freely.",
   "help": [
-    { "target": "#map", "title": "The map", "text": "Each circle is a siege, coloured by the side that prevailed: blue for Parliament, red for the Royalists, yellow for the Scots. A number means several sieges at one place. Click a circle to read about it, and zoom in to see the names." },
+    { "target": "#map", "title": "The map", "text": "Each circle is a siege, coloured by the side that prevailed: blue for Royalists, red for the Parliamentarians, yellow for the Scots. A number means several sieges at one place. Click a circle to read about it, and zoom in to see the names." },
     { "target": "#storiesBox", "title": "Stories", "text": "Open Stories to pick a thread: how sieges ended, a campaign, a commander or a theme. The map shows only those sieges, with an account of what links them, and Follow the story takes you through them one at a time." },
     { "target": "#hist", "title": "Sieges begun, by year", "text": "Click a year to see only the sieges that began then, or press Play to watch the wars unfold year by year." },
     { "target": "#sides", "title": "Who prevailed", "text": "Untick a side to hide the sieges it won. Underneath, you can size the circles by how long each siege lasted." },
